@@ -1,0 +1,868 @@
+path,class,view,group,x,y,w,h,scenario
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (43).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk000,142,97,44,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (65).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk000,122,226,33,40,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (187).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk001,180,141,40,32,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (392).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk003,173,58,41,24,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (393).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk003,172,58,40,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (394).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk003,171,65,40,24,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (395).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk003,165,72,40,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (425).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk004,141,146,40,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (428).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk004,140,149,40,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (431).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk004,141,153,41,24,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (438).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk004,165,159,40,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (442).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk004,176,173,44,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (579).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk005,190,92,43,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (583).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Cloudy/blk005,169,99,40,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (591).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Cloudy/blk005,133,81,43,29,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (596).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk005,126,77,44,30,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (611).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk006,111,70,42,24,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (642).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk006,19,69,44,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (665).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk006,28,42,48,32,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (675).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk006,89,7,47,30,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (679).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk006,145,30,50,40,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (716).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Cloudy/blk007,393,119,48,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (724).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk007,435,125,43,30,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (733).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk007,454,131,41,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (740).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk007,450,132,43,27,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (755).jpg,Anafi-Extended,Знизу,Anafi-Extended/Cloudy/blk007,461,105,41,29,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (844).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk008,243,342,50,34,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (850).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk008,257,309,48,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (870).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk008,282,305,41,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (877).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk008,284,306,45,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (888).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk008,290,326,43,24,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (910).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk009,263,292,57,26,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (912).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk009,259,281,64,32,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (950).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk009,266,253,59,25,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (960).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk009,268,249,59,33,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (980).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk009,267,251,57,29,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1007).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Cloudy/blk010,268,249,59,35,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1025).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk010,269,248,67,36,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1028).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk010,273,247,63,34,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1049).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk010,277,247,62,39,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1095).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk010,275,235,57,43,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1104).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Cloudy/blk011,274,242,52,28,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1164).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk011,285,230,46,32,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Cloudy\Anafi_Extended_Cloudy (1167).jpg,Anafi-Extended,Збоку,Anafi-Extended/Cloudy/blk011,286,229,47,35,Cloudy
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (5).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk000,874,849,69,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (25).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk000,856,852,86,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (51).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk000,854,857,76,41,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (57).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk000,857,849,72,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (67).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk000,845,854,84,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (110).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk001,851,854,78,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (113).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk001,851,859,83,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (123).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk001,846,857,90,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (168).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk001,870,824,72,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (175).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk001,865,810,81,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (229).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk002,887,684,72,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (235).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk002,876,675,86,55,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (251).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk002,887,639,72,47,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (269).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk002,898,597,65,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (297).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk002,910,535,59,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (300).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk003,909,525,62,44,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (305).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk003,909,516,73,42,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (314).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk003,913,497,70,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (346).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk003,927,435,70,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (379).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk003,952,427,58,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (440).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk004,941,390,59,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (441).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk004,938,390,64,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (458).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk004,934,397,61,41,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (468).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk004,927,394,67,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (498).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk004,919,401,70,37,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (515).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk005,935,393,59,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (529).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk005,941,385,73,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (545).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk005,951,382,78,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (572).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk005,965,379,69,56,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (594).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk005,979,376,73,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (602).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk006,1052,362,73,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (639).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk006,1047,371,65,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (645).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk006,1049,372,61,47,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (669).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk006,1033,369,73,62,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (673).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk006,1036,382,59,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (701).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk007,1011,386,72,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (734).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk007,994,391,83,62,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (743).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk007,1004,396,65,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (750).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk007,991,401,78,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (763).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk007,996,396,76,64,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (833).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk008,979,411,64,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (835).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk008,977,411,67,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (854).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk008,965,410,76,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (868).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk008,951,408,75,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (891).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk008,946,407,72,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (914).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk009,941,397,69,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (969).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk009,937,404,69,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (985).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk009,938,399,79,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (991).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk009,946,396,65,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1005).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk010,943,394,69,50,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1007).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk010,951,393,64,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1052).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk010,944,382,79,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1082).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk010,935,372,89,61,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1089).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk010,943,376,75,58,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1101).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk011,948,377,76,53,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1117).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk011,948,376,69,45,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1149).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Evening/blk011,971,776,79,59,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1172).jpg,Anafi-Extended,Знизу,Anafi-Extended/Evening/blk011,966,879,79,61,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1199).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Evening/blk011,966,1022,86,51,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Evening\Anafi_Extended_Evening (1200).jpg,Anafi-Extended,Збоку,Anafi-Extended/Evening/blk012,972,1032,75,48,Evening
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (23).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk000,466,445,217,151,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (26).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Sunny/blk000,58,927,262,183,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (33).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk000,458,432,209,180,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (93).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk000,152,349,317,270,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (147).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk001,394,837,215,151,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (157).jpg,Anafi-Extended,Збоку,Anafi-Extended/Sunny/blk001,24,861,233,151,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (174).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Sunny/blk001,413,805,201,180,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (186).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk001,386,445,177,148,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (189).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Sunny/blk001,204,980,230,156,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (229).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk002,574,964,228,151,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (230).jpg,Anafi-Extended,Збоку,Anafi-Extended/Sunny/blk002,654,1284,69,64,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (239).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk002,794,945,244,169,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (264).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk002,842,903,238,177,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (314).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk003,850,1184,64,42,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (316).jpg,Anafi-Extended,Збоку,Anafi-Extended/Sunny/blk003,863,1181,58,45,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (325).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk003,609,1033,207,130,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (377).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk003,509,629,98,53,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (397).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk003,29,559,127,85,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (411).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk004,442,263,120,83,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (424).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk004,385,265,98,81,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (466).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk004,555,739,66,49,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (487).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Sunny/blk004,132,157,113,81,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (508).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk005,417,729,140,98,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (510).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk005,417,710,155,113,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (568).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk005,403,543,110,69,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (569).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk005,395,540,106,76,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (577).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk005,265,555,115,81,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (612).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk006,128,555,110,83,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (644).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk006,417,498,96,81,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (671).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk006,496,358,88,66,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (691).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk006,434,223,96,61,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (703).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk007,412,142,93,79,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (710).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk007,412,101,86,88,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (730).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk007,388,98,101,71,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (739).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk007,388,165,96,76,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (749).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk007,400,233,88,74,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (817).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk008,415,565,79,74,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (831).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk008,407,683,91,66,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (857).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk008,569,746,103,69,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (876).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk008,952,707,98,79,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (893).jpg,Anafi-Extended,Спереду/ззаду,Anafi-Extended/Sunny/blk008,862,714,113,69,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (930).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk009,449,717,103,79,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (939).jpg,Anafi-Extended,Збоку,Anafi-Extended/Sunny/blk009,373,705,106,98,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (950).jpg,Anafi-Extended,Під кутом 3/4,Anafi-Extended/Sunny/blk009,236,683,103,93,Sunny
+C:\datasets\VisioDECT\Anafi-Extended\images\Sunny\Anafi_Extended_sunny (963).jpg,Anafi-Extended,Знизу,Anafi-Extended/Sunny/blk009,536,806,58,47,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (9).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk000,1095,353,43,37,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (15).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk000,1048,213,49,37,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (58).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk000,1473,158,47,37,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (64).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk000,1354,148,49,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (175).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk001,1440,409,41,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (177).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk001,1469,353,43,29,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (188).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk001,1588,84,53,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (190).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk001,1627,10,56,41,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (205).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk002,1295,195,51,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (212).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Cloudy/blk002,1157,371,55,39,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (218).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk002,1050,495,37,41,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (221).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk002,1001,538,49,35,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (258).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk002,900,737,43,35,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (305).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk003,1219,784,47,25,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (329).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk003,1301,797,45,25,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (377).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk003,1009,741,41,23,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (437).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk004,1038,745,41,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (447).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Cloudy/blk004,992,704,41,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (493).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk004,1262,661,43,29,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (494).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk004,1276,659,41,27,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (548).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk005,1284,201,49,37,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (573).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Cloudy/blk005,1572,86,51,41,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (583).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk005,1831,205,45,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (592).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk005,1794,384,49,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (611).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk006,1870,2,80,47,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (641).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk006,1163,421,53,39,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (679).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk006,1527,686,43,35,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (687).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Cloudy/blk006,1340,632,51,41,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (708).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk007,951,822,49,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (714).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk007,966,840,43,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (854).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk008,953,727,41,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (858).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk008,793,706,41,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (895).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Cloudy/blk008,1375,669,45,37,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (896).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk008,1381,671,41,35,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (936).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk009,1475,503,49,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (973).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk009,16,37,66,55,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (985).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk009,380,254,45,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (997).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk009,452,371,47,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1025).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk010,1245,372,47,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1083).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk010,1368,665,41,33,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1086).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk010,1332,733,47,31,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1090).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk010,1247,337,74,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1124).jpg,DJIFPV,Збоку,DJIFPV/Cloudy/blk011,978,408,58,58,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1175).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk011,1375,630,58,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1180).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk011,1190,665,58,45,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1190).jpg,DJIFPV,Знизу,DJIFPV/Cloudy/blk011,1179,513,58,45,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Cloudy\DJI_FPV_Cloudy (1200).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Cloudy/blk012,1210,879,62,43,Cloudy
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (3).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk000,1130,637,72,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (67).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk000,1406,735,51,47,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (70).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk000,1399,733,51,39,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (99).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk000,1097,339,62,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (115).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk001,1034,384,60,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (116).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk001,1027,382,68,58,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (182).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk001,949,563,68,60,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (199).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk001,974,595,64,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (213).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk002,968,733,76,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (214).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk002,968,745,72,56,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (216).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk002,966,766,78,56,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (224).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk002,956,895,72,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (323).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk003,1159,402,70,49,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (325).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk003,1171,355,60,45,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (358).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk003,1204,435,55,35,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (366).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk003,1241,589,45,45,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (393).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk003,1268,844,55,41,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (408).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk004,1340,639,51,37,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (419).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk004,1329,694,51,43,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (423).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk004,1329,692,53,35,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (463).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk004,1264,676,55,37,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (512).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk005,1399,663,55,39,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (570).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk005,1479,840,41,33,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (596).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk005,1537,906,47,43,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (621).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk006,1603,1021,41,33,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (626).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk006,1619,1025,41,33,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (667).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk006,1514,912,45,51,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (683).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk006,1397,819,62,41,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (712).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk007,1188,499,66,49,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (719).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk007,1181,489,70,45,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (722).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk007,1194,482,64,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (732).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk007,1286,464,72,56,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (803).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk008,440,565,70,60,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (805).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk008,395,575,68,49,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (824).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk008,222,593,64,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (843).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Evening/blk008,255,591,70,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (910).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk009,1029,489,66,53,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (930).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk009,968,484,58,51,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (960).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk009,826,528,62,45,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (991).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk009,908,719,64,47,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1014).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk010,1477,680,72,49,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1064).jpg,DJIFPV,Знизу,DJIFPV/Evening/blk010,1582,106,94,76,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1070).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk010,1354,129,99,74,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1090).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk010,820,376,95,68,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1116).jpg,DJIFPV,Збоку,DJIFPV/Evening/blk011,715,552,103,72,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1154).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk011,1077,1008,66,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1187).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk011,1087,684,55,43,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1194).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk011,1056,538,68,43,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1198).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk011,1001,374,74,55,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Evening\DJI_FPV_Evening (1200).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Evening/blk012,951,28,82,56,Evening
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (48).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk000,386,634,53,42,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (74).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk000,385,607,74,53,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (86).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk000,369,648,76,56,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (93).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk000,365,669,69,55,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (133).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk001,342,674,74,52,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (142).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk001,345,678,70,52,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (145).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk001,337,668,82,57,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (175).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk001,363,663,70,56,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (212).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk002,373,686,64,49,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (235).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk002,370,702,67,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (242).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk002,368,701,74,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (244).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk002,373,699,67,46,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (327).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk003,326,712,57,52,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (351).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Sunny/blk003,330,724,65,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (362).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk003,326,727,74,53,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (365).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk003,328,729,69,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (424).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk004,346,729,67,55,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (434).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk004,344,729,69,49,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (441).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk004,337,727,69,51,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (445).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk004,335,727,65,48,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (454).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk004,325,720,64,48,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (504).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk005,201,694,67,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (512).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk005,178,685,69,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (556).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk005,60,719,62,34,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (585).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk005,86,830,46,32,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (601).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk006,335,772,56,42,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (660).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk006,199,473,53,48,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (667).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk006,288,486,53,42,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (668).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk006,288,482,53,44,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (693).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk006,275,699,55,42,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (733).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk007,321,777,62,42,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (758).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk007,371,508,55,37,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (759).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk007,371,482,53,39,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (770).jpg,DJIFPV,Під кутом 3/4,DJIFPV/Sunny/blk007,309,484,48,41,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (807).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk008,348,284,32,41,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (809).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk008,330,286,41,37,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (842).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk008,349,230,46,35,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (962).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk009,157,872,55,34,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (980).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk009,155,892,49,37,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (984).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk009,159,895,46,39,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (1002).jpg,DJIFPV,Спереду/ззаду,DJIFPV/Sunny/blk010,160,899,49,36,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (1005).jpg,DJIFPV,Знизу,DJIFPV/Sunny/blk010,160,894,49,39,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (1021).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk010,167,825,56,39,Sunny
+C:\datasets\VisioDECT\DJIFPV\images\Sunny\DJI_FPV_Sunny (1072).jpg,DJIFPV,Збоку,DJIFPV/Sunny/blk010,404,552,113,79,Sunny
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (9).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk000,616,999,44,42,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (18).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk000,574,991,44,37,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (25).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk000,555,969,50,36,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (42).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk000,552,918,55,53,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (44).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk000,558,915,42,53,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (68).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Cloudy/blk000,605,901,50,44,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (122).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk001,709,823,41,33,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (127).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk001,711,818,44,33,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (128).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk001,711,815,44,37,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (153).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk001,729,771,44,41,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (198).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk001,708,745,44,39,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (216).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Cloudy/blk002,700,736,41,33,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (223).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk002,687,731,51,36,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (259).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk002,648,659,56,44,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (266).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk002,630,639,56,45,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (286).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk002,531,591,59,42,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (295).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk002,474,575,61,42,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (312).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk003,416,522,56,42,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (313).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk003,416,519,56,44,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (322).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Cloudy/blk003,399,503,56,45,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (337).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk003,362,519,64,51,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (342).jpg,DJIPhantom,Знизу,DJIPhantom/Cloudy/blk003,343,525,70,48,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (379).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Cloudy/blk003,309,552,61,59,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (391).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk003,323,558,59,56,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (406).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk004,346,563,64,44,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (426).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk004,388,547,65,45,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (433).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk004,401,530,72,58,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (451).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk004,457,514,61,51,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (462).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk004,454,499,70,50,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (466).jpg,DJIPhantom,Знизу,DJIPhantom/Cloudy/blk004,460,500,59,48,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (467).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk004,458,494,67,50,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (477).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk004,460,483,65,56,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (505).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk005,494,444,75,56,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (534).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk005,619,348,72,62,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (542).jpg,DJIPhantom,Знизу,DJIPhantom/Cloudy/blk005,623,346,98,72,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (548).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk005,645,372,86,70,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (554).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk005,648,405,69,53,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (592).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk005,630,452,75,62,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (599).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk005,628,477,98,64,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (604).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,637,511,81,58,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (620).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk006,639,631,83,65,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (622).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,648,641,72,69,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (655).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,768,580,100,100,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (667).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,870,525,81,83,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (691).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk006,1043,372,112,108,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (697).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,1052,374,123,76,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (699).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk006,1068,382,97,67,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (704).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk007,1063,355,115,89,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (716).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk007,1074,338,118,101,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (724).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk007,1080,329,137,98,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (726).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk007,1110,326,90,95,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (738).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk007,1110,313,126,101,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (749).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Cloudy/blk007,1108,334,117,87,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (779).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk007,996,438,103,81,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (800).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk008,899,525,84,65,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (809).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk008,874,556,90,81,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (819).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk008,863,651,98,67,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (820).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk008,856,659,101,69,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (858).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk008,798,868,94,65,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (860).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk008,779,874,112,72,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (866).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk008,790,887,100,67,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (867).jpg,DJIPhantom,Збоку,DJIPhantom/Cloudy/blk008,784,888,100,69,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Cloudy\Dji_pantom_cloudy (900).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Cloudy/blk009,731,831,103,75,Cloudy
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (21).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk000,960,516,58,41,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (28).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk000,974,480,53,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (29).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk000,975,476,55,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (31).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk000,962,481,64,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (57).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk000,1034,493,66,43,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (83).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk000,1085,489,79,55,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (98).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk000,1105,493,62,45,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (100).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk001,1104,485,58,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (117).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk001,1104,521,58,43,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (135).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk001,1094,570,62,56,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (137).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk001,1090,576,70,47,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (142).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk001,1094,604,55,45,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (146).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk001,1087,606,66,60,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (152).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk001,1077,625,64,53,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (162).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk001,1068,640,62,41,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (200).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk002,1021,677,62,64,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (202).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk002,1024,681,64,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (372).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk003,983,683,41,36,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (449).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk004,784,563,42,38,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (452).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk004,797,543,46,33,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (474).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk004,913,393,56,45,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (475).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk004,913,380,62,51,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (488).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk004,991,265,70,51,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (489).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk004,994,259,66,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (493).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk004,1021,233,56,43,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (495).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk004,1019,224,66,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (521).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1051,354,62,47,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (544).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1034,596,60,51,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (552).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1023,676,66,51,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (555).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1019,683,83,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (585).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1232,736,62,41,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (593).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk005,1233,741,62,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (608).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1235,677,64,40,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (619).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1226,647,60,47,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (647).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk006,1156,610,56,41,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (650).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1152,602,60,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (652).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1145,596,64,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (668).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1105,546,79,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (678).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk006,1085,517,87,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (686).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk006,1075,480,75,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (708).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk007,1006,276,96,73,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (711).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk007,1002,259,90,85,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (746).jpg,DJIPhantom,Знизу,DJIPhantom/Evening/blk007,1021,581,107,77,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (756).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk007,1026,642,126,87,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (768).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk007,1039,677,130,85,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (780).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk007,955,715,119,83,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (782).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk007,945,711,113,104,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (806).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk008,618,806,104,83,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (811).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk008,599,824,96,49,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (837).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk008,644,674,77,53,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (839).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk008,646,662,83,58,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (844).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk008,646,642,96,64,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (857).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk008,636,653,83,68,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (863).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk008,597,674,96,53,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (919).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk009,846,764,77,66,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (920).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk009,859,762,56,51,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (938).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk009,1119,787,53,34,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (963).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk009,1301,617,53,40,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (965).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk009,1329,610,53,36,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (975).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk009,1416,604,47,40,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (981).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk009,1493,585,53,47,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (983).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk009,1505,578,58,45,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1007).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1682,519,77,62,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1013).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1702,495,66,56,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1014).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1704,489,64,79,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1025).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1719,478,83,64,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1067).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk010,1732,387,100,72,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1071).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1755,355,77,83,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1094).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1490,372,181,136,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1098).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk010,1499,393,124,102,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1106).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk011,1394,401,126,102,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1111).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk011,1316,416,121,98,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1113).jpg,DJIPhantom,Спереду/ззаду,DJIPhantom/Evening/blk011,1279,406,169,126,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1128).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk011,1068,450,136,119,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1145).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk011,721,514,153,102,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1176).jpg,DJIPhantom,Під кутом 3/4,DJIPhantom/Evening/blk011,222,581,145,100,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1192).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk011,121,612,149,109,Evening
+C:\datasets\VisioDECT\DJIPhantom\images\Evening\Dji_pantom_Evening (1200).jpg,DJIPhantom,Збоку,DJIPhantom/Evening/blk012,115,617,117,105,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (2).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk000,814,222,87,73,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (4).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk000,817,216,87,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (60).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk000,795,224,90,81,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (77).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk000,823,215,89,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (126).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk001,1370,173,81,76,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (152).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk001,1562,149,94,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (179).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk001,1428,130,100,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (189).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk001,1326,109,94,72,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (232).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk002,881,120,86,73,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (234).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk002,849,124,84,73,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (237).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk002,810,129,81,76,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (249).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk002,655,107,83,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (318).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk003,355,374,73,59,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (368).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk003,519,649,65,47,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (372).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk003,545,646,62,45,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (394).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk003,723,624,58,51,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (440).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk004,1075,565,62,47,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (475).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk004,1255,542,69,44,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (479).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk004,1255,528,67,48,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (481).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk004,1253,526,67,53,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (553).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk005,1378,154,87,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (558).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk005,1375,120,98,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (570).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk005,1409,65,98,75,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (581).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk005,1326,91,90,76,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (638).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk006,538,247,111,84,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (653).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk006,318,363,122,94,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (670).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk006,128,593,122,76,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (688).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk006,480,618,122,83,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (715).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Cloudy/blk007,698,433,114,70,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (733).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk007,771,416,122,73,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (757).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk007,608,272,256,153,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (798).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk007,628,204,226,142,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (801).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk008,630,208,231,150,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (825).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk008,592,121,234,168,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (877).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk008,650,134,249,140,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (896).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk008,1387,65,293,181,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (912).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk009,916,152,276,159,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (922).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk009,485,190,270,162,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (927).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Cloudy/blk009,321,179,270,157,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (933).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk009,257,190,284,143,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1012).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk010,893,657,70,45,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1019).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk010,895,651,75,44,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1058).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk010,840,551,92,53,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1091).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk010,575,291,184,101,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1100).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk011,457,134,212,134,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1104).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk011,366,132,304,161,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1106).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk011,382,121,235,165,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1123).jpg,EFT-E410S,Знизу,EFT-E410S/Cloudy/blk011,201,3,369,206,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Cloudy\EFT E410S_Cloudy (1200).jpg,EFT-E410S,Збоку,EFT-E410S/Cloudy/blk012,486,517,189,73,Cloudy
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (11).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk000,1032,410,134,136,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (30).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk000,1038,375,146,119,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (55).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk000,1668,714,134,113,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (86).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk000,2005,884,113,95,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (140).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk001,1703,1010,105,68,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (163).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk001,1447,810,113,82,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (174).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk001,1518,512,103,72,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (187).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk001,1219,555,109,82,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (203).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk002,1073,709,107,94,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (207).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk002,1056,802,113,109,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (209).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk002,1031,843,119,94,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (212).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk002,1015,646,117,101,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (303).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk003,919,734,78,58,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (319).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Evening/blk003,937,545,84,58,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (331).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk003,900,523,72,58,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (370).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Evening/blk003,1120,687,88,56,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (403).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk004,1204,693,94,62,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (427).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk004,1843,970,82,43,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (429).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk004,1897,968,78,49,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (454).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk004,1514,1034,82,45,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (533).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk005,1375,498,60,43,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (544).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk005,1276,436,58,55,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (547).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk005,1348,484,53,47,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (549).jpg,EFT-E410S,Знизу,EFT-E410S/Evening/blk005,1340,490,62,45,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (613).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk006,962,444,66,49,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (616).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk006,894,434,66,45,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (649).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk006,619,514,68,47,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (658).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk006,584,424,60,43,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (737).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk007,2306,239,92,101,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (768).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk007,1334,679,68,47,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (789).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk007,1251,747,60,45,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (795).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk007,1297,601,55,39,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (804).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk008,1280,617,56,41,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (807).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Evening/blk008,1235,590,55,41,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (847).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk008,1572,619,56,37,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (888).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk008,1679,623,55,39,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (939).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk009,1999,952,70,45,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (947).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk009,2186,911,76,39,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (949).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk009,2225,905,82,47,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (980).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk009,1812,866,78,51,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1011).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk010,1648,816,84,55,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1018).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk010,1473,771,86,51,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1025).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk010,1366,964,80,47,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1065).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk010,1599,506,78,60,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1130).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk011,690,192,101,72,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1157).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk011,810,473,66,49,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1160).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk011,900,459,62,49,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1190).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk011,941,584,45,39,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Evening\EFT E410S_Evening (1200).jpg,EFT-E410S,Збоку,EFT-E410S/Evening/blk012,992,391,49,37,Evening
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (36).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk000,875,516,86,76,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (37).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk000,881,521,84,74,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (56).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk000,935,594,82,68,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (99).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk000,1019,670,70,60,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (113).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk001,1017,722,90,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (131).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk001,1046,781,68,60,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (150).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk001,1044,825,78,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (175).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk001,1038,790,78,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (201).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk002,1007,757,84,60,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (207).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk002,1048,747,80,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (228).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk002,1106,732,82,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (256).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk002,1173,712,84,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (309).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk003,1408,693,76,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (325).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk003,1510,685,88,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (331).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk003,1558,683,76,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (346).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk003,1675,671,84,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (406).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk004,1878,578,82,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (411).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk004,1823,578,95,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (415).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk004,1794,576,90,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (419).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk004,1759,580,90,64,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (511).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk005,1502,621,90,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (512).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk005,1506,619,88,60,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (515).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk005,1500,617,78,64,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (524).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk005,1488,623,78,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (551).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk005,1286,677,86,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (600).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk006,955,757,84,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (619).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk006,879,779,76,56,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (626).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk006,873,788,88,58,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (627).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk006,881,788,78,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (731).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk007,296,872,72,62,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (735).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk007,267,890,74,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (783).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk007,331,917,66,53,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (791).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk007,331,925,68,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (802).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk008,325,931,70,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (824).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk008,368,950,70,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (836).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Sunny/blk008,380,956,74,56,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (854).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Sunny/blk008,401,940,64,45,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (892).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk008,440,810,72,47,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (925).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Sunny/blk009,495,740,72,56,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (931).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk009,499,710,74,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (939).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Sunny/blk009,586,673,72,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (998).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk009,2133,683,88,66,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1021).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk010,1003,728,80,49,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1023).jpg,EFT-E410S,Під кутом 3/4,EFT-E410S/Sunny/blk010,1038,749,76,49,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1025).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk010,1087,720,92,56,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1048).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk010,1023,603,78,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1054).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk010,1013,603,70,55,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1107).jpg,EFT-E410S,Знизу,EFT-E410S/Sunny/blk011,727,551,70,51,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1134).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk011,21,810,68,47,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1138).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk011,19,868,60,47,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1149).jpg,EFT-E410S,Збоку,EFT-E410S/Sunny/blk011,37,845,68,47,Sunny
+C:\datasets\VisioDECT\EFT-E410S\images\Sunny\EFT E410S_Sunny (1200).jpg,EFT-E410S,Спереду/ззаду,EFT-E410S/Sunny/blk012,2246,375,97,66,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (24).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk000,832,314,61,65,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (50).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk000,810,244,75,67,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (71).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk000,817,289,76,62,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (97).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk000,820,294,56,69,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (139).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk001,810,320,72,78,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (148).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk001,806,314,73,73,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (161).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk001,796,326,84,65,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (171).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk001,814,325,72,67,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (235).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk002,835,330,56,59,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (272).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk002,859,339,61,47,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (273).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk002,852,337,67,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (277).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk002,860,337,62,55,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (314).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk003,492,158,65,55,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (316).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk003,494,77,62,53,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (351).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk003,966,94,64,42,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (398).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk003,944,199,61,38,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (405).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk004,1038,383,65,55,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (415).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk004,1147,665,70,50,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (432).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk004,1091,824,50,41,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (451).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk004,935,432,72,55,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (515).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Cloudy/blk005,425,598,79,61,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (542).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk005,781,651,59,48,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (582).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk005,885,443,69,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (587).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk005,1033,403,69,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (608).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Cloudy/blk006,1320,509,61,47,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (653).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk006,1156,330,62,58,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (684).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk006,1258,353,64,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (696).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk006,1212,152,72,48,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (709).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk007,1061,108,98,70,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (713).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk007,1063,118,98,67,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (745).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk007,1004,254,98,61,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (760).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk007,999,266,90,61,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (865).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Cloudy/blk008,704,443,95,61,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (886).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk008,1452,380,109,62,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (890).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk008,1449,503,79,56,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (895).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk008,1465,580,73,47,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (915).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk009,1417,672,59,53,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (932).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk009,1033,564,72,48,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (946).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk009,1074,561,75,48,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (961).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk009,1239,653,59,45,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1028).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk010,1214,150,100,61,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1035).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Cloudy/blk010,1306,5,100,73,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1055).jpg,Mavic_Air,Знизу,Mavic_Air/Cloudy/blk010,874,36,108,76,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1097).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk010,1004,625,61,50,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1145).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk011,1615,469,83,53,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1171).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk011,486,302,83,44,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1182).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk011,340,114,92,67,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1194).jpg,Mavic_Air,Збоку,Mavic_Air/Cloudy/blk011,764,122,83,47,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Cloudy\MAVIC_Air_Cloudy (1200).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Cloudy/blk012,5,12,106,67,Cloudy
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (13).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk000,1060,113,70,72,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (24).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Evening/blk000,1006,364,40,27,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (36).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk000,962,282,42,23,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (50).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk000,1085,220,54,30,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (105).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk001,1110,565,45,60,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (122).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk001,997,554,66,58,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (129).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk001,1099,600,58,51,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (159).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk001,1110,610,76,55,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (235).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk002,1209,209,40,31,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (237).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk002,1259,206,46,26,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (278).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk002,1656,37,55,39,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (297).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk002,1163,18,66,45,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (321).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk003,1334,311,54,40,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (338).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk003,1198,146,74,52,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (347).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk003,1039,254,67,43,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (353).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk003,1114,341,72,47,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (440).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk004,1174,854,45,21,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (486).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk004,1155,820,41,33,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (498).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk004,1197,833,45,30,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (528).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk005,1128,783,47,24,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (543).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk005,1143,820,45,26,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (568).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk005,1259,879,65,33,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (586).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk005,857,881,49,29,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (602).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk006,995,857,47,35,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (618).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk006,1300,788,65,50,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (623).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk006,1316,766,58,42,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (629).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk006,1196,760,74,47,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (754).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk007,1498,311,76,60,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (767).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk007,1488,319,107,74,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (772).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk007,1551,257,90,55,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (777).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk007,1634,147,99,74,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (798).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Evening/blk007,1182,712,66,55,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (834).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk008,964,908,54,33,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (844).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk008,978,899,40,37,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (857).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk008,1070,956,42,23,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (875).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk008,1192,868,40,30,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (908).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Evening/blk009,1175,821,70,60,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (943).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk009,1208,997,51,51,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (950).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk009,1208,1020,58,43,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (998).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Evening/blk009,1155,97,86,74,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1012).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk010,1145,282,97,72,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1034).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk010,1426,792,70,51,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1047).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk010,1399,882,66,51,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1086).jpg,Mavic_Air,Знизу,Mavic_Air/Evening/blk010,1205,382,63,46,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1096).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk010,1233,524,69,48,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1103).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk011,1271,876,74,40,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1109).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk011,1385,888,84,55,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1178).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk011,830,720,138,64,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1196).jpg,Mavic_Air,Збоку,Mavic_Air/Evening/blk011,1331,837,146,70,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Evening\MAVIC_Air_Evening (1200).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Evening/blk012,1582,917,115,56,Evening
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (29).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk000,1071,524,106,76,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (50).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk000,1057,528,103,76,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (52).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk000,1049,537,106,72,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (65).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk000,1005,574,97,78,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (111).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk001,746,786,90,61,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (169).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk001,672,863,65,56,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (175).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk001,661,875,81,50,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (199).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk001,698,870,69,51,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (218).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk002,706,869,72,56,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (257).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk002,751,799,73,58,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (270).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk002,807,676,61,53,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (281).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk002,799,591,72,50,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (323).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk003,840,231,61,50,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (341).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk003,854,244,64,58,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (356).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk003,852,230,59,59,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (382).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk003,868,231,70,62,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (404).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk004,871,221,59,48,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (452).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk004,863,213,75,55,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (464).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk004,866,208,70,48,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (498).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk004,985,191,56,58,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (502).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk005,1029,231,73,51,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (523).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk005,1303,269,87,53,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (532).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk005,1610,330,75,50,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (579).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk005,790,172,78,45,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (629).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk006,1013,144,79,59,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (659).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk006,1624,532,92,53,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (670).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk006,1562,584,97,53,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (685).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk006,1555,587,92,47,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (779).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk007,667,167,97,70,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (830).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk008,1004,122,94,81,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (875).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk008,982,492,104,75,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (880).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk008,985,496,98,61,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (887).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk008,979,505,114,61,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (900).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk009,985,497,106,70,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (933).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk009,982,482,114,62,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (936).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk009,976,478,109,69,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (972).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk009,966,475,106,64,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1050).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk010,954,558,103,61,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1068).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk010,951,556,115,69,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1090).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk010,940,574,109,62,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1099).jpg,Mavic_Air,Спереду/ззаду,Mavic_Air/Sunny/blk010,937,581,122,61,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1112).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk011,940,574,106,78,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1138).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk011,935,577,109,79,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1152).jpg,Mavic_Air,Збоку,Mavic_Air/Sunny/blk011,937,580,98,76,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1184).jpg,Mavic_Air,Знизу,Mavic_Air/Sunny/blk011,932,589,111,69,Sunny
+C:\datasets\VisioDECT\Mavic_Air\images\Sunny\MAVIC_Air_Sunny (1200).jpg,Mavic_Air,Під кутом 3/4,Mavic_Air/Sunny/blk012,929,588,115,70,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (6).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Cloudy/blk000,449,58,77,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (41).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Cloudy/blk000,295,504,46,45,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (84).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk000,438,66,76,63,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (91).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk000,428,56,76,58,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (126).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Cloudy/blk001,428,60,67,53,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (149).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk001,456,160,67,51,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (193).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Cloudy/blk001,556,201,131,91,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (196).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk001,549,195,124,91,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (217).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk002,570,197,118,79,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (224).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk002,556,228,128,65,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (234).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk002,583,221,105,62,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (294).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk002,108,174,137,74,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (327).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk003,133,201,104,86,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (333).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk003,86,216,145,75,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (351).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk003,99,201,151,75,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (391).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk003,429,223,122,81,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (402).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk004,623,235,104,74,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (420).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk004,551,209,128,75,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (423).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk004,560,211,118,82,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (432).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk004,580,221,121,76,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (524).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk005,380,592,42,30,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (530).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk005,374,617,41,29,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (554).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk005,353,647,43,32,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (594).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk005,392,638,45,26,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (638).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Cloudy/blk006,424,398,41,30,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (666).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk006,430,257,45,33,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (673).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk006,438,210,48,32,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (691).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk006,455,84,36,42,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (713).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk007,468,32,41,31,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (718).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk007,465,38,42,35,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (725).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk007,468,84,41,35,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (781).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk007,468,559,41,28,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (810).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk008,482,524,43,31,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (821).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk008,492,489,47,32,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (865).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk008,601,285,51,42,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (880).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk008,642,210,56,42,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (903).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk009,742,5,81,62,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (932).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk009,725,140,77,52,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (951).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk009,722,221,81,53,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (992).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk009,691,456,86,44,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1021).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk010,932,154,187,97,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1031).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk010,865,137,154,100,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1059).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk010,141,84,177,117,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1093).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk010,303,478,198,91,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1094).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Cloudy/blk010,340,482,206,85,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1113).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk011,394,487,191,79,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1152).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk011,444,455,197,97,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1153).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Cloudy/blk011,427,464,224,87,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1175).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk011,416,485,198,79,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Cloudy\MAVIC2_Enterprise_Dual_Cloudy (1200).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Cloudy/blk012,429,592,198,64,Cloudy
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (21).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk000,1339,362,95,103,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (22).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk000,1324,360,95,74,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (33).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk000,1318,460,82,61,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (45).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk000,1224,560,92,61,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (133).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk001,853,981,82,82,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (145).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk001,1026,939,76,74,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (185).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk001,1613,928,66,89,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (199).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk001,1834,976,68,66,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (208).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk002,1993,1008,45,33,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (350).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk003,1960,265,47,49,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (352).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk003,1956,259,39,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (358).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk003,1958,248,43,39,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (425).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk004,1989,98,53,49,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (457).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk004,1969,154,60,53,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (463).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk004,1917,163,46,36,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (497).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk004,1172,93,41,26,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (520).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk005,940,87,43,48,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (526).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk005,1024,60,42,38,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (571).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk005,1445,318,55,51,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (594).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk005,1761,310,51,47,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (606).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk006,2028,199,66,56,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (638).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk006,2345,39,55,76,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (673).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk006,1837,296,55,70,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (697).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk006,1311,357,51,51,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (715).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk007,1218,1,66,45,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (758).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk007,1268,500,64,62,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (767).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk007,1276,557,64,60,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (772).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk007,1278,615,56,51,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (793).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk007,1340,679,56,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (821).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk008,1866,849,41,33,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (840).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk008,1583,790,44,37,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (846).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk008,1407,747,47,32,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (886).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk008,1403,1044,56,36,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (944).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk009,1929,578,72,58,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (962).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk009,1921,568,84,60,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (981).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk009,1915,375,78,66,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (998).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk009,2153,418,76,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1010).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Evening/blk010,2301,447,55,60,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1035).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk010,2240,336,56,64,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1037).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk010,2227,288,64,47,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1072).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk010,1927,77,72,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1121).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk011,1901,118,60,49,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1128).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk011,1732,259,64,45,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1142).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Evening/blk011,1555,377,62,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1177).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk011,1510,520,62,55,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Evening\MAVIC2_Enterprise_Dual_Evening (1200).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Evening/blk012,1841,296,51,64,Evening
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (47).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk000,750,585,86,68,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (69).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk000,606,380,60,74,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (71).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk000,604,421,56,64,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (94).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk000,545,598,68,78,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (138).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk001,1147,622,68,70,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (151).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk001,1155,850,78,58,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (176).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk001,676,639,78,68,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (189).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk001,690,641,76,88,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (202).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk002,1456,696,45,31,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (207).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk002,1421,425,44,32,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (217).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk002,1319,546,41,27,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (375).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk003,888,519,44,44,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (392).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk003,1047,335,40,32,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (396).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk003,1089,253,51,42,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (423).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk004,1123,314,43,33,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (456).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk004,1299,185,42,36,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (493).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Sunny/blk004,1350,72,68,55,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (494).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk004,1332,71,66,45,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (517).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk005,1218,244,66,62,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (526).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk005,360,261,51,60,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (589).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk005,477,672,53,58,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (596).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk005,448,776,70,64,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (627).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk006,1736,614,60,55,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (648).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk006,953,762,45,49,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (701).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk007,503,260,92,55,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (730).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk007,840,70,68,47,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (738).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Sunny/blk007,740,95,76,70,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (794).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk007,486,325,45,42,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (802).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk008,490,284,47,36,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (803).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk008,494,287,44,32,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (858).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk008,1160,590,38,40,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (873).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk008,1337,552,45,36,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (901).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk009,703,570,64,55,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (982).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Sunny/blk009,1136,465,47,39,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (989).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk009,1087,158,66,54,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (992).jpg,Mavic_Enterprise,Спереду/ззаду,Mavic_Enterprise/Sunny/blk009,1107,154,56,41,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1001).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk010,1112,212,78,64,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1017).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk010,1073,438,68,64,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1021).jpg,Mavic_Enterprise,Під кутом 3/4,Mavic_Enterprise/Sunny/blk010,1075,426,66,64,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1039).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk010,538,7,76,62,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1105).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk011,879,599,74,55,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1126).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk011,1691,745,45,33,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1135).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk011,1407,763,41,39,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1197).jpg,Mavic_Enterprise,Збоку,Mavic_Enterprise/Sunny/blk011,1578,243,64,53,Sunny
+C:\datasets\VisioDECT\Mavic_Enterprise\images\Sunny\MAVIC2_Enterprise_Dual_Sunny (1200).jpg,Mavic_Enterprise,Знизу,Mavic_Enterprise/Sunny/blk012,1570,251,56,53,Sunny
